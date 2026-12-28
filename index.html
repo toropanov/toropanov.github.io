@@ -3,85 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Anton Toropanov — Frontend Developer &amp; Designer</title>
+  <title>Anton Toropanov — Frontend Developer &amp; UX Designer</title>
   <meta name="description" content="I design and build web and mobile apps. Explore my open-source tools, HabitWorth for Android, and selected design work.">
   <meta name="theme-color" content="#fbfaf7">
+  <link rel="stylesheet" href="main.css">
   <link rel="icon" href="images/folio/signature.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/instrumentserif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="images/folio/guides.webp" as="image" media="(min-width: 1100px)" fetchpriority="high">
-  <link rel="stylesheet" href="main.css">
+  <link rel="preload" href="images/folio/guides.webp" as="image" media="(min-width: 760px)">
+  <link rel="preload" href="images/folio/guides-small.webp" as="image" media="(max-width: 759px)">
   <script defer src="bundle.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#work">Skip to work</a>
   <header>
-    <div class="hero">
-      <h1>
-        <span class="name"><em>I’m</em> Anton Toropanov</span>
-        <span class="role">Frontend <span>Developer</span></span>
-        <em class="designer">&amp; designer</em>
-      </h1>
-      <p class="intro">I design and build web and mobile apps, <br>from the first sketch to release.</p>
-      <code class="stack"><span><b>const</b> stack = </span><b>[</b>'React', 'TypeScript', 'React Native'<b>]</b></code>
-      <nav aria-label="Profiles">
-        <picture>
-          <source media="(max-width: 759px)" srcset="images/folio/keyboard-small.webp" width="390" height="132">
-          <img src="images/folio/keyboard.webp" width="562" height="178" fetchpriority="high" alt="">
-        </picture>
-        <a href="https://www.linkedin.com/in/toropanov/">LinkedIn</a>
-        <a href="https://hh.ru/resume/9f805d08ff0c1a3eca0039ed1f367a7a624d78" aria-label="HH résumé">HH</a>
-        <a class="github" href="https://github.com/toropanov">GitHub</a>
-        <a href="https://www.behance.net/toropanov/">Behance</a>
-      </nav>
-    </div>
+    <img class="monogram" src="images/folio/signature.svg" width="56" height="31" alt="">
+    <h1>
+      <picture>
+        <source media="(max-width: 759px)" srcset="images/folio/anton-small.svg" width="320" height="150">
+        <img src="images/folio/anton.svg" width="561" height="225" alt="Anton" fetchpriority="high">
+      </picture>
+      <span>Toropanov</span>
+    </h1>
+    <p class="role"><span>Frontend Developer</span> <em>&amp; UX Designer</em></p>
+    <p class="intro">I design and build web and mobile apps, <br>from the first sketch to release.</p>
+    <code class="stack"><span><b>const</b> stack = </span><b>[</b>'React', 'TypeScript', 'Figma'<b>]</b></code>
   </header>
 
   <main id="work">
     <section class="source" aria-labelledby="open">
       <div>
         <h2 id="open">Open <em>source</em></h2>
-        <code class="command"><b>$</b> gh repo list <a href="https://github.com/toropanov">toropanov</a></code>
+        <code class="command"><b>$</b> <a href="https://github.com/toropanov?tab=repositories" target="_blank" rel="noopener" aria-label="gh repo list — All repositories on GitHub">gh repo list</a> <a href="https://github.com/toropanov" target="_blank" rel="noopener">toropanov</a></code>
       </div>
       <div class="repositories">
         <ul>
           <li>
-            <a href="https://github.com/toropanov/obsidian-conflict-resolver">Obsidian Conflict Resolver</a>
+            <a href="https://github.com/toropanov/obsidian-conflict-resolver" target="_blank" rel="noopener">Obsidian Conflict Resolver</a>
             <span class="language ts">TypeScript</span>
             <p>Compare conflicting copies of a note <br>and choose what to keep.</p>
           </li>
           <li>
-            <a href="https://github.com/toropanov/feedshell">Feedshell</a>
+            <a href="https://github.com/toropanov/feedshell" target="_blank" rel="noopener">Feedshell</a>
             <span class="language js">JavaScript</span>
             <p>Read RSS and Atom feeds in the <br>terminal with Vim shortcuts.</p>
           </li>
           <li>
-            <a href="https://github.com/toropanov/android-ai-food-tracker-app">AI Food Tracker</a>
+            <a href="https://github.com/toropanov/android-ai-food-tracker-app" target="_blank" rel="noopener">AI Food Tracker</a>
             <span class="language kotlin">Kotlin</span>
             <p>Estimate calories and macros from <br>a meal photo or description.</p>
           </li>
           <li>
-            <a href="https://github.com/toropanov/android-cleaner-app">Android Cleaner</a>
+            <a href="https://github.com/toropanov/android-cleaner-app" target="_blank" rel="noopener">Android Cleaner</a>
             <span class="language java">Java</span>
             <p>Check folder sizes and clear selected <br>files on your phone.</p>
           </li>
           <li>
-            <a href="https://github.com/toropanov/table-habits-export">Table Habits Export</a>
+            <a href="https://github.com/toropanov/table-habits-export" target="_blank" rel="noopener">Table Habits Export</a>
             <span class="language js">JavaScript</span>
             <p>Turn your habit history into daily <br>entries for your journal.</p>
           </li>
         </ul>
-        <a class="button all" href="https://github.com/toropanov?tab=repositories">
-          <img src="images/folio/github.svg" width="21" height="21" alt="">All repositories
-        </a>
+      </div>
+      <div class="profiles">
+        <nav aria-label="Profiles">
+          <picture>
+            <source media="(max-width: 999px)" srcset="images/folio/keyboard-small.webp" width="364" height="132">
+            <img src="images/folio/keyboard.webp" width="497" height="159" loading="lazy" decoding="async" alt="">
+          </picture>
+          <a href="https://www.linkedin.com/in/toropanov/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://hh.ru/resume/9f805d08ff0c1a3eca0039ed1f367a7a624d78" target="_blank" rel="noopener" aria-label="HH résumé">HH</a>
+          <a class="github" href="https://github.com/toropanov" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.behance.net/toropanov/" target="_blank" rel="noopener">Behance</a>
+        </nav>
       </div>
     </section>
 
     <section class="app" aria-labelledby="app-name">
       <picture class="waves">
-        <source media="(max-width: 999px)" srcset="images/folio/waves-small.webp" width="390" height="480">
-        <img src="images/folio/waves.webp" width="1440" height="590" loading="lazy" decoding="async" alt="">
+        <source media="(max-width: 999px)" srcset="images/folio/waves-small.svg" width="390" height="506">
+        <img src="images/folio/waves.svg" width="1440" height="590" loading="lazy" decoding="async" alt="">
       </picture>
       <p class="platform">
         <img src="images/folio/icon.svg" width="40" height="40" loading="lazy" alt="">
@@ -91,10 +93,10 @@
         <h2 id="app-name">Habit<span>Worth</span></h2>
         <p>Set a reward for each habit. Every time you <br>check it off, your virtual balance grows toward <br>a goal you choose.</p>
         <div class="stores">
-          <a class="button" href="https://play.google.com/store/apps/details?id=app.habitworth">
+          <a class="button" href="https://play.google.com/store/apps/details?id=app.habitworth" target="_blank" rel="noopener">
             <img src="images/folio/play.svg" width="35" height="35" loading="lazy" alt="">Google Play
           </a>
-          <a class="button" href="https://www.rustore.ru/catalog/app/app.habitworth">
+          <a class="button" href="https://www.rustore.ru/catalog/app/app.habitworth" target="_blank" rel="noopener">
             <img src="images/folio/rustore.svg" width="35" height="35" loading="lazy" alt="">RuStore
           </a>
         </div>
@@ -109,50 +111,46 @@
       <h2 id="design-title">Design <em>work</em></h2>
       <ul class="gallery">
         <li>
-          <a href="https://www.behance.net/gallery/59669389/Firefits">
-            <picture>
-              <source media="(max-width: 699px)" srcset="images/folio/firefits-small.svg" width="161" height="164">
-              <img src="images/folio/firefits.svg" width="505" height="404" loading="lazy" alt="A face in the shape of a flame">
-            </picture>
-            <span>Firefits<small>Brand identity</small></span>
-            <span class="button">View project</span>
-          </a>
+          <picture>
+            <source media="(max-width: 999px)" srcset="images/folio/firefits-small.svg" width="161" height="164">
+            <img src="images/folio/firefits.svg" width="505" height="404" loading="lazy" alt="A face in the shape of a flame">
+          </picture>
+          <span>Firefits<small>Brand identity</small></span>
+          <a class="button" href="https://www.behance.net/gallery/59669389/Firefits" target="_blank" rel="noopener" aria-label="View project — Firefits on Behance">View project</a>
         </li>
         <li>
-          <a href="https://www.behance.net/gallery/46247227/BetterYou-Habit-Tracker-App">
-            <picture>
-              <source media="(max-width: 699px)" srcset="images/folio/betteryou-small.svg" width="161" height="164">
-              <img src="images/folio/betteryou.svg" width="505" height="404" loading="lazy" alt="Red B monogram">
-            </picture>
-            <span>BetterYou<small>Habit tracker</small></span>
-            <span class="button">View project</span>
-          </a>
+          <picture>
+            <source media="(max-width: 999px)" srcset="images/folio/betteryou-small.svg" width="161" height="164">
+            <img src="images/folio/betteryou.svg" width="505" height="404" loading="lazy" alt="Red B monogram">
+          </picture>
+          <span>BetterYou<small>Habit tracker</small></span>
+          <a class="button" href="https://www.behance.net/gallery/46247227/BetterYou-Habit-Tracker-App" target="_blank" rel="noopener" aria-label="View project — BetterYou on Behance">View project</a>
         </li>
         <li>
-          <a href="https://www.behance.net/gallery/65765941/Bitco-Sketch-Crypto-App">
-            <picture>
-              <source media="(max-width: 699px)" srcset="images/folio/bitco-small.svg" width="161" height="164">
-              <img src="images/folio/bitco.svg" width="505" height="404" loading="lazy" alt="BIT/CO wordmark">
-            </picture>
-            <span>Bitco<small>Crypto app</small></span>
-            <span class="button">View project</span>
-          </a>
+          <picture>
+            <source media="(max-width: 999px)" srcset="images/folio/bitco-small.svg" width="161" height="164">
+            <img src="images/folio/bitco.svg" width="505" height="404" loading="lazy" alt="BIT/CO wordmark">
+          </picture>
+          <span>Bitco<small>Crypto app</small></span>
+          <a class="button" href="https://www.behance.net/gallery/65765941/Bitco-Sketch-Crypto-App" target="_blank" rel="noopener" aria-label="View project — Bitco on Behance">View project</a>
         </li>
         <li>
-          <a href="https://www.behance.net/gallery/256205101/HabitWorth">
-            <picture>
-              <source media="(max-width: 699px)" srcset="images/folio/habitworth-small.svg" width="161" height="164">
-              <img src="images/folio/habitworth.svg" width="505" height="404" loading="lazy" alt="Black and yellow piggy bank">
-            </picture>
-            <span>HabitWorth<small>Android app</small></span>
-            <span class="button">View project</span>
-          </a>
+          <picture>
+            <source media="(max-width: 999px)" srcset="images/folio/habitworth-small.svg" width="161" height="164">
+            <img src="images/folio/habitworth.svg" width="505" height="404" loading="lazy" alt="HabitWorth app icon on its construction grid">
+          </picture>
+          <span>HabitWorth<small>Android app</small></span>
+          <a class="button" href="https://www.behance.net/gallery/256205101/HabitWorth" target="_blank" rel="noopener" aria-label="View project — HabitWorth on Behance">View project</a>
         </li>
       </ul>
     </section>
 
     <section class="about" aria-labelledby="bio">
       <h2 id="bio">Behind the <em>code</em></h2>
+      <picture class="pattern">
+        <source media="(max-width: 999px)" srcset="images/folio/piste-small.webp" width="390" height="516">
+        <img src="images/folio/piste.webp" width="760" height="808" loading="lazy" decoding="async" alt="">
+      </picture>
       <picture class="photos">
         <source media="(max-width: 999px)" srcset="images/folio/photos-small-1x.webp, images/folio/photos-small.webp 2x" width="390" height="369">
         <img src="images/folio/photos-1x.webp" srcset="images/folio/photos.webp 2x" width="730" height="670"
@@ -178,12 +176,12 @@
 
   <footer>
     <picture class="tools">
-      <source media="(max-width: 999px)" srcset="images/folio/footer-small.webp" width="390" height="423">
-      <img src="images/folio/footer.webp" width="1440" height="450" loading="lazy" decoding="async" alt="">
+      <source media="(max-width: 999px)" srcset="images/folio/footer-small.webp" width="390" height="385">
+      <img src="images/folio/footer.webp" width="1440" height="465" loading="lazy" decoding="async" alt="">
     </picture>
     <h2>Let’s talk</h2>
     <p>I want to be involved in projects that I can <br class="mobile">be proud of, <br class="desktop">join an amazing team and <br class="mobile">advance my development career.</p>
-    <a href="mailto:toropanov@yandex.com">toropanov@yandex.com</a>
+    <a href="mailto:toropanov@yandex.com" target="_blank" rel="noopener">toropanov@yandex.com</a>
     <img src="images/folio/signature.svg" width="56" height="31" loading="lazy" alt="">
   </footer>
   <noscript><img src="https://mc.yandex.ru/watch/26463723" alt="" width="1" height="1" hidden></noscript>
