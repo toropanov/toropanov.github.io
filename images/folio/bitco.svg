@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="505" height="404" viewBox="0 0 505 404">
+  <defs>
+    <clipPath id="clip0">
+      <path d="M0 40.4A40.4 40.4 0 1 1 80.8 40.4A40.4 40.4 0 1 1 0 40.4Z"/>
+    </clipPath>
+    <clipPath id="clip1">
+      <path d="M0 27.27A27.27 27.27 0 1 1 54.54 27.27A27.27 27.27 0 1 1 0 27.27Z"/>
+    </clipPath>
+    <clipPath id="clip2">
+      <path d="M0 40.4A40.4 40.4 0 1 1 80.8 40.4A40.4 40.4 0 1 1 0 40.4Z"/>
+    </clipPath>
+    <clipPath id="clip3">
+      <path d="M0 27.27A27.27 27.27 0 1 1 54.54 27.27A27.27 27.27 0 1 1 0 27.27Z"/>
+    </clipPath>
+    <clipPath id="clip4">
+      <path d="M0 21.21A21.21 21.21 0 1 1 42.42 21.21A21.21 21.21 0 1 1 0 21.21Z"/>
+    </clipPath>
+    <clipPath id="clip5">
+      <path d="M0 22.22A22.22 22.22 0 1 1 44.44 22.22A22.22 22.22 0 1 1 0 22.22Z"/>
+    </clipPath>
+    <linearGradient id="grad6" gradientUnits="userSpaceOnUse" x1="82" y1="160" x2="424" y2="245">
+      <stop offset="0%" stop-color="#17273F"/>
+      <stop offset="27%" stop-color="#20324B"/>
+      <stop offset="51%" stop-color="#334C6B"/>
+      <stop offset="79%" stop-color="#233956"/>
+      <stop offset="100%" stop-color="#192940"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <g transform="translate(44.44, 76.76)" opacity="0.46">
+      <path d="M37.37 0L37.37 250.48M106.05 0L106.05 250.48M121.2 0L121.2 250.48M165.64 0L165.64 250.48M208.06 0L208.06 250.48M250.48 0L250.48 250.48M297.95 0L297.95 250.48M339.36 0L339.36 250.48M379.76 0L379.76 250.48M0 84.84L416.12 84.84M0 96.96L416.12 96.96M0 125.24L416.12 125.24M0 153.52L416.12 153.52M0 165.64L416.12 165.64" fill="none" stroke="#8C9FB7" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(343.4, 161.6)" opacity="0.56">
+      <path d="M0 40.4A40.4 40.4 0 1 1 80.8 40.4A40.4 40.4 0 1 1 0 40.4Z" fill="none" stroke="#8C9FB7" stroke-width="1.5" clip-path="url(#clip0)"/>
+    </g>
+    <g transform="translate(356.53, 174.73)" opacity="0.56">
+      <path d="M0 27.27A27.27 27.27 0 1 1 54.54 27.27A27.27 27.27 0 1 1 0 27.27Z" fill="none" stroke="#8C9FB7" stroke-width="1.5" clip-path="url(#clip1)"/>
+    </g>
+    <g transform="translate(273.71, 161.6)" opacity="0.56">
+      <path d="M0 40.4A40.4 40.4 0 1 1 80.8 40.4A40.4 40.4 0 1 1 0 40.4Z" fill="none" stroke="#8C9FB7" stroke-width="1.5" clip-path="url(#clip2)"/>
+    </g>
+    <g transform="translate(286.84, 174.73)" opacity="0.56">
+      <path d="M0 27.27A27.27 27.27 0 1 1 54.54 27.27A27.27 27.27 0 1 1 0 27.27Z" fill="none" stroke="#8C9FB7" stroke-width="1.5" clip-path="url(#clip3)"/>
+    </g>
+    <g transform="translate(90.9, 161.6)" opacity="0.56">
+      <path d="M0 21.21A21.21 21.21 0 1 1 42.42 21.21A21.21 21.21 0 1 1 0 21.21Z" fill="none" stroke="#8C9FB7" stroke-width="1.5" clip-path="url(#clip4)"/>
+    </g>
+    <g transform="translate(91.91, 197.96)" opacity="0.56">
+      <path d="M0 22.22A22.22 22.22 0 1 1 44.44 22.22A22.22 22.22 0 1 1 0 22.22Z" fill="none" stroke="#8C9FB7" stroke-width="1.5" clip-path="url(#clip5)"/>
+    </g>
+    <g transform="translate(199.98, 76.76)" opacity="0.55">
+      <path d="M-4.04 250.48L94.94 0M8.08 250.48L107.06 0" fill="none" stroke="#8C9FB7" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(483.25, 264)">
+      <ellipse cx="7.5" cy="7.5" rx="7.5" ry="7.5" fill="#142236"/>
+    </g>
+    <g transform="translate(483.25, 285.15)">
+      <ellipse cx="7.5" cy="7.5" rx="7.5" ry="7.5" fill="#233652"/>
+    </g>
+    <g transform="translate(483.25, 306.3)">
+      <ellipse cx="7.5" cy="7.5" rx="7.5" ry="7.5" fill="#476087"/>
+    </g>
+    <g transform="translate(483.25, 327.45)">
+      <ellipse cx="7.5" cy="7.5" rx="7.5" ry="7.5" fill="#AEBCCD"/>
+    </g>
+    <g transform="translate(483.25, 348.6)">
+      <ellipse cx="7.5" cy="7.5" rx="7.5" ry="7.5" fill="#F7B719"/>
+    </g>
+    <path d="M81.81 162.61L112.11 162.61C142.41 162.61 146.45 190.89 129.28 199.98C150.49 205.03 146.45 241.39 114.13 241.39L81.81 241.39L81.81 162.61ZM96.96 174.73L96.96 194.93L111.1 194.93C128.27 194.93 128.27 174.73 112.11 174.73L96.96 174.73ZM96.96 207.05L96.96 229.27L114.13 229.27C133.32 229.27 133.32 207.05 113.12 207.05L96.96 207.05Z" fill="url(#grad6)"/>
+    <path d="M150.49 162.61L165.64 162.61L165.64 241.39L150.49 241.39L150.49 162.61Z" fill="url(#grad6)"/>
+    <path d="M172.71 162.61L235.33 162.61L235.33 175.74L212.1 175.74L212.1 241.39L196.95 241.39L196.95 175.74L172.71 175.74L172.71 162.61Z" fill="url(#grad6)"/>
+    <path d="M228.26 246.44L260.58 164.63C261.93 161.26 263.95 159.58 266.64 159.58L273.71 159.58L242.4 240.38C241.05 244.42 239.03 246.44 236.34 246.44L228.26 246.44Z" fill="url(#grad6)"/>
+    <path d="M341.38 172.71L335.32 180.79C333.97 182.81 331.95 182.81 329.26 180.79C313.1 167.66 290.88 176.75 290.88 202C290.88 227.25 313.1 236.34 329.26 223.21C331.95 221.19 333.97 221.19 335.32 223.21L342.39 230.28C318.15 255.53 275.73 240.38 275.73 202C275.73 163.62 316.13 148.47 341.38 172.71Z" fill="url(#grad6)"/>
+    <path d="M383.8 161.6C438.34 161.6 438.34 242.4 383.8 242.4C329.26 242.4 329.26 161.6 383.8 161.6ZM383.8 174.73C350.47 174.73 350.47 229.27 383.8 229.27C417.13 229.27 417.13 174.73 383.8 174.73Z" fill="url(#grad6)"/>
+  </g>
+</svg>
